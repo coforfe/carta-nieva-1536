@@ -1,0 +1,13 @@
+"""Lectura del papel, en español y en inglés. De aquí salen las lecturas y los README (analisis/generar_textos.py)."""
+P = [
+("Muoha [Mucha] duda se pone en que iremos a España tan presto como se dezía, por algunas rrazones que aún no están tan claras que las podamos sauer. Témese la ida de Alemaña. Tan bien se dize que an ido a llam[a]r al duque de Urbino para dalle el cargo de capitán gen[e]ral.",
+ "There is much doubt that we shall go to Spain as soon as was being said, for some reasons not yet clear enough for us to know them. The journey to Germany is feared. It is also said that they have gone to call the Duke of Urbino, to give him the post of captain general."),
+("El duque de Alua desea mucho quedar en Rroma dor [por] bicario del inperio, i procúralo con todas sus fuerças; i anme cert[i]ficado que a cfrecido [ofrecido] a Cobos i a Granbela de dalles cien mil ducados porque se lo den despachado. Cargo es que no ai ombre en el mundo que no le tomse [tomase], porque ai de estar debaxo de su mano el que fuere mquí [aquí] bisorrei i todos los enbaxadores que el enperador tubiere en Italia.",
+ "The Duke of Alba greatly wishes to stay in Rome as vicar of the Empire, and strives for it with all his strength; and I have been assured that he has offered to give Cobos and Granvelle a hundred thousand ducats to have it settled for him. It is a post no man in the world would refuse, because whoever is viceroy here, and all the ambassadors the emperor may have in Italy, are to be under his hand."),
+("La ora de aora es benida posta que tr[a]e nueua como el rrei de Francia m [ha] tomado al duque de Saboia a Ginba [Ginebra?]. Si esto es berdad, la gerr[a] tenemos en las manos, pues el enperador no puede dexar de aiudar al duque. De todo será buestra señ[o]ría abisado.",
+ "This very hour a courier has come with news that the King of France has taken Geneva [?] from the Duke of Savoy. If this is true, we have war on our hands, for the emperor cannot fail to help the duke. Your lordship will be kept informed of everything."),
+("Don Pedro de la Cueua no está tan adelante como solía; la causa él la deue sauer.",
+ "Don Pedro de la Cueva is not as well placed as he used to be; he must know the reason himself."),
+]
+CLARO = ("Este papel suplico a v(uest)ra s(eñorí)a que mande luego quemar, porque ansý cunple a my y a todos. A Arnedo no escryvo nada desto, ny quyero que lo sepan, porque no me maten que me vaya.",
+ "I beg your lordship to have this paper burned at once, for so it suits me and everyone. To Arnedo I write nothing of this, nor do I want them to know, so that they do not pester me to death to leave.")
