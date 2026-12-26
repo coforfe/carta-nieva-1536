@@ -1,0 +1,16 @@
+{
+ "signos": 208,
+ "sin_valor": {},
+ "naturalidad": -1.006,
+ "barajadas_mejor": -1.561,
+ "control_quijote": [
+  -0.946,
+  -0.691
+ ],
+ "letras_en_palabras": 0.553,
+ "barajadas_palabras_mejor": 0.139,
+ "control_palabras": [
+  0.438,
+  0.846
+ ]
+}
