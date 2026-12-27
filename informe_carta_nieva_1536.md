@@ -28,7 +28,9 @@ Dieciséis renglones, 773 signos de 21 formas, con las palabras separadas. Es un
 - La minuta del f. 40r se miró en el visor después de la prueba. Es otra carta: habla de la estancia en Nápoles, del ejército y del ataque francés a Saboya, y dice que el duque de Alba «entra continuamente en consejo». No es la solución de este papel.
 - El inventario une el papel a la carta de Arnedo. Se propone separarlos, por lo que dicen los dos textos.
 
+- **Revisión de 13 palabras (2026-12-27), pedida por Cyphersolver.** Todas tienen los signos claros: son errores del papel, no lecturas nuestras equivocadas. Cuatro son letras en claro escritas en lugar de su signo («a», «c», «o»; inferido). Detalle en `resultados/revision_13_palabras.md` y figura en `docs/img/revision_13_palabras.jpg`.
+
 ## Pendiente
 
 - Revisión por una persona experta.
-- Mirar «Ginba» en el original.
+- «Ginba»: mirado con aumento el 2026-12-27; los seis signos se ven y no falta ninguno.
