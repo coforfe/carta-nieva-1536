@@ -6,7 +6,7 @@
 
 > **Status: the key has been found and the paper can be read in full.** The key was drawn from one part of the paper and tested on another part set aside. A word or two remain doubtful. The work still needs review by an expert. [Here is the reading](lectura_carta_nieva_1536.en.md).
 
-**Go to:** [What it says](#what-the-paper-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-the-paper-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -35,6 +35,49 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 **The paper and the letter beside it.** The inventory joins them and dates them in Arnedo, 16 January 1536. The paper was written in Italy, and the letter seems to be of January 1537 (inferred; [the reasons](lectura_carta_nieva_1536.en.md#when-and-where-it-was-written)).
 
 It is a sister project of the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530), the one from [Rome of 1573](https://github.com/coforfe/carta-roma-1573), the 1575 letters from [Paris](https://github.com/coforfe/carta-paris-1575) and the [Duke of Gandía](https://github.com/coforfe/carta-gandia-1575), the one from [Laxenburg of 1632](https://github.com/coforfe/carta-laxenburg-1632), the [Cardinal of Aragón's cipher](https://github.com/coforfe/cartas-aragon-1675) and the London letters of [1624](https://github.com/coforfe/carta-londres-1624) and [1687](https://github.com/coforfe/carta-londres-1687).
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** Charles V was returning victorious from Tunis and spending the winter in Italy. The Duke of Milan had just died childless, and France and Spain were again disputing his duchy.
+
+**What was worrying them.** Two things. Abroad, war: a courier has just brought news that the King of France is attacking the Duke of Savoy, the Emperor's ally. At court, power: Nieva reports, from hearsay, that the Duke of Alba has offered the two chief ministers a hundred thousand ducats to stay in Rome as vicar of the Empire. Writing that down could cost him dearly.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg"><img src="docs/img/retratos/1536_duque_de_alba.jpg" width="110" alt="Portrait of The Duke of Alba"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo,_3rd_Duke_of_Alba">The Duke of Alba</a></b><br>offers the money, rumour has it</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Gossaert_(called_Mabuse)_(Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1536_francisco_de_los_cobos.jpg" width="110" alt="Portrait of Francisco de los Cobos"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francisco_de_los_Cobos">Francisco de los Cobos</a></b><br>the Emperor's minister</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Portrait of Granvelle"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle">Granvelle</a></b><br>the Emperor's minister</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_(by_Titian)_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg"><img src="docs/img/retratos/1536_duque_de_urbino.jpg" width="110" alt="Portrait of The Duke of Urbino"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francesco_Maria_I_della_Rovere">The Duke of Urbino</a></b><br>candidate for captain general</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg"><img src="docs/img/retratos/1536_carlos_iii_de_saboya.jpg" width="110" alt="Portrait of Charles III of Savoy"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_III_of_Savoy">Charles III of Savoy</a></b><br>under attack</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg"><img src="docs/img/retratos/1536_francisco_i.jpg" width="110" alt="Portrait of Francis I of France"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis_I_of_France">Francis I of France</a></b><br>the attacker</sub></td>
+</tr>
+</table>
+
+- *Writer:* the **[Count of Nieva](https://es.wikipedia.org/wiki/Condado_de_Nieva)** (the title, in Spanish), travelling with the court (inferred from the handwriting).
+- *Recipient:* “Your lordship”, probably the **[Constable of Castile](https://en.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco,_3rd_Duke_of_Fr%C3%ADas)**, to whom Nieva's other letters are addressed.
+- *Mentioned:* the **[Duke of Alba](https://en.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo,_3rd_Duke_of_Alba)**; **[Francisco de los Cobos](https://en.wikipedia.org/wiki/Francisco_de_los_Cobos)** and **[Nicolas Perrenot de Granvelle](https://en.wikipedia.org/wiki/Nicolas_Perrenot_de_Granvelle)**, the Emperor's ministers; the **[Duke of Urbino](https://en.wikipedia.org/wiki/Francesco_Maria_I_della_Rovere)**, a candidate for captain general; **[Pedro de la Cueva](https://es.wikipedia.org/wiki/Pedro_de_la_Cueva_y_Velasco)** (in Spanish), who is losing favour; the **[Duke of Savoy](https://en.wikipedia.org/wiki/Charles_III_of_Savoy)** and the **[King of France](https://en.wikipedia.org/wiki/Francis_I_of_France)**.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **The Duke of Alba:** Antonis Mor, 1557. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg)
+- **Francisco de los Cobos:** Jan Gossaert, about 1530-1532. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Gossaert_%28called_Mabuse%29_%28Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg)
+- **Granvelle:** attributed to Titian, 1548. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Titien_%28attribu%C3%A9_%C3%A0%29_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg)
+- **The Duke of Urbino:** Titian, 1536-1538. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_%28by_Titian%29_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg)
+- **Charles III of Savoy:** attributed to Jean Clouet or Defendente Ferrari, early 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg)
+- **Francis I of France:** Jean Clouet, about 1527-1530. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the paper says, in Spanish and English
 
@@ -184,3 +227,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, texts, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).

@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y el papel se lee entero.** La clave se sacó de una parte del papel y se comprobó en otra guardada aparte. Queda alguna palabra dudosa. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_nieva_1536.md).
 
-**Ir a:** [Qué dice](#qué-dice-el-papel-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-el-papel-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -35,6 +35,49 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 **El papel y la carta de al lado.** El inventario los une y los fecha en Arnedo, el 16 de enero de 1536. El papel se escribió en Italia, y la carta parece de enero de 1537 (inferido; [los motivos](lectura_carta_nieva_1536.md#cuándo-y-dónde-se-escribió)).
 
 Es un proyecto hermano de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530), de la de [Roma de 1573](https://github.com/coforfe/carta-roma-1573), de las de 1575 de [París](https://github.com/coforfe/carta-paris-1575) y del [duque de Gandía](https://github.com/coforfe/carta-gandia-1575), de la de [Laxenburg de 1632](https://github.com/coforfe/carta-laxenburg-1632), de la [cifra del cardenal de Aragón](https://github.com/coforfe/cartas-aragon-1675) y de las cartas de Londres de [1624](https://github.com/coforfe/carta-londres-1624) y [1687](https://github.com/coforfe/carta-londres-1687).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Carlos V volvía victorioso de Túnez y pasaba el invierno en Italia. El duque de Milán acababa de morir sin hijos, y Francia y España volvían a disputarse ese ducado.
+
+**Qué preocupaba.** Dos cosas. Fuera, la guerra: acaba de llegar un correo con la noticia de que el rey de Francia ataca al duque de Saboya, aliado del Emperador. Dentro, el poder: Nieva cuenta, de oídas, que el duque de Alba ha ofrecido cien mil ducados a los dos ministros principales para quedarse en Roma como vicario del Imperio. Escribir eso podía costar caro.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg"><img src="docs/img/retratos/1536_duque_de_alba.jpg" width="110" alt="Retrato de El duque de Alba"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo_y_Pimentel">El duque de Alba</a></b><br>ofrece el dinero, según el rumor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Gossaert_(called_Mabuse)_(Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1536_francisco_de_los_cobos.jpg" width="110" alt="Retrato de Francisco de los Cobos"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_de_los_Cobos_y_Molina">Francisco de los Cobos</a></b><br>ministro del Emperador</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Le_Titien_(attribu%C3%A9_%C3%A0)_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg"><img src="docs/img/retratos/1536_granvela.jpg" width="110" alt="Retrato de Granvela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela">Granvela</a></b><br>ministro del Emperador</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_(by_Titian)_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg"><img src="docs/img/retratos/1536_duque_de_urbino.jpg" width="110" alt="Retrato de El duque de Urbino"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francesco_Maria_della_Rovere">El duque de Urbino</a></b><br>candidato a capitán general</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg"><img src="docs/img/retratos/1536_carlos_iii_de_saboya.jpg" width="110" alt="Retrato de Carlos III de Saboya"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_III_de_Saboya">Carlos III de Saboya</a></b><br>el atacado</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg"><img src="docs/img/retratos/1536_francisco_i.jpg" width="110" alt="Retrato de Francisco I de Francia"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_I_de_Francia">Francisco I de Francia</a></b><br>el atacante</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[conde de Nieva](https://es.wikipedia.org/wiki/Condado_de_Nieva)** (el título), que viaja con la corte (inferido por la letra).
+- *Recibe:* «Vuestra señoría», probablemente el **[condestable de Castilla](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco_y_Tovar)**, a quien van las otras cartas de Nieva.
+- *Se menciona a:* el **[duque de Alba](https://es.wikipedia.org/wiki/Fernando_%C3%81lvarez_de_Toledo_y_Pimentel)**; **[Francisco de los Cobos](https://es.wikipedia.org/wiki/Francisco_de_los_Cobos_y_Molina)** y **[Nicolás Perrenot de Granvela](https://es.wikipedia.org/wiki/Nicol%C3%A1s_Perrenot_de_Granvela)**, ministros del Emperador; el **[duque de Urbino](https://es.wikipedia.org/wiki/Francesco_Maria_della_Rovere)**, candidato a capitán general; **[Pedro de la Cueva](https://es.wikipedia.org/wiki/Pedro_de_la_Cueva_y_Velasco)**, que pierde favor; el **[duque de Saboya](https://es.wikipedia.org/wiki/Carlos_III_de_Saboya)** y el **[rey de Francia](https://es.wikipedia.org/wiki/Francisco_I_de_Francia)**.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **El duque de Alba:** Antonio Moro, 1557. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_%C3%81lvarez_de_Toledo,_III_Duque_de_Alba,_retratado_por_Antonio_Moro.jpg)
+- **Francisco de los Cobos:** Jan Gossaert, hacia 1530-1532. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Gossaert_%28called_Mabuse%29_%28Netherlandish_-_Portrait_of_Francisco_de_los_Cobos_y_Molina_-_Google_Art_Project.jpg)
+- **Granvela:** atribuido a Tiziano, 1548. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Titien_%28attribu%C3%A9_%C3%A0%29_%E2%80%93_Portrait_de_Nicolas_Perrenot_de_Granvelle_%E2%80%93_Mus%C3%A9e_du_Temps,_Besan%C3%A7on.jpeg)
+- **El duque de Urbino:** Tiziano, 1536-1538. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Francesco_Maria_della_Rovere,_Duke_of_Urbino_%28by_Titian%29_%E2%80%93_Galleria_degli_Uffizi,_Florence.jpg)
+- **Carlos III de Saboya:** atribuido a Jean Clouet o a Defendente Ferrari, principios del siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CharlesIIIofSaboy-byJeanClouet.jpg)
+- **Francisco I de Francia:** Jean Clouet, hacia 1527-1530. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dice el papel, en español y en inglés
 
@@ -184,3 +227,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
